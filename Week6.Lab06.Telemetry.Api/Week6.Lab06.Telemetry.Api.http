@@ -1,0 +1,6 @@
+@Week6.Lab06.Telemetry.Api_HostAddress = http://localhost:5051
+
+GET {{Week6.Lab06.Telemetry.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Week6.Lab06.Telemetry.Api/Week6.Lab06.Telemetry.Api.csproj" />
+  <Project Path="Week7.Blazor.Client/Week7.Blazor.Client.csproj" />
+</Solution>
